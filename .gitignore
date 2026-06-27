@@ -1,3 +1,10 @@
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile C:\Users\Arsal\.ssh\id_ed25519_portfolio
+    IdentitiesOnly yes
+    StrictHostKeyChecking accept-new
+
 # Python cache
 __pycache__/
 *.pyc
